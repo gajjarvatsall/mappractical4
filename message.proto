@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package message;
+
+service MessageService {
+  rpc SendMessage (MessageRequest) returns (MessageReply) {}
+}
+
+message MessageRequest {
+  string name = 1;
+  string message = 2;
+}
+
+message MessageReply {
+  string reply = 1;
+  int32 timestamp = 2;
+}
